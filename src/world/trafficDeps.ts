@@ -1,0 +1,23 @@
+// Re-export shims so systems can import navigation helpers from one module.
+export {
+  type AABB,
+  type RoadNode,
+  ROAD_LINES,
+  LANE_OFFSET,
+  clampToWorld,
+  dist2,
+  laneEntry,
+  laneTarget,
+  nodeNeighbors,
+  nodePos,
+  findRoadPath,
+  nearestNode,
+  resolveCircle,
+  raycast2D,
+  segmentClear,
+  shortestAngle as shortAngle,
+  WORLD_BOUNDS,
+  ROAD_HALF,
+  BLOCK_CENTERS,
+  BLOCK_HALF,
+} from './nav';
